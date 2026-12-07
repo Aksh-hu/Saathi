@@ -1,0 +1,132 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --saathi-bg: #F8F9FB;
+    --saathi-surface: #FFFFFF;
+    --saathi-subtle: #F0F4F9;
+    --saathi-text: #202536;
+    --saathi-text-secondary: #697386;
+    --saathi-text-muted: #969EAB;
+    --saathi-border: #E9ECF1;
+    --saathi-accent: #665CE6;
+    --saathi-lavender: #F1EEFF;
+    --saathi-aqua: #EAF9F8;
+    --saathi-pink: #FFF0F6;
+    --saathi-peach: #FFF3E9;
+  }
+
+  .dark {
+    --saathi-bg: #0E1117;
+    --saathi-surface: #161B26;
+    --saathi-subtle: #1E2536;
+    --saathi-text: #F1F5F9;
+    --saathi-text-secondary: #94A3B8;
+    --saathi-text-muted: #64748B;
+    --saathi-border: #262F42;
+    --saathi-accent: #8179F2;
+    --saathi-lavender: #221D3D;
+    --saathi-aqua: #122B2C;
+    --saathi-pink: #331928;
+    --saathi-peach: #332318;
+  }
+
+  html {
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  .dark body {
+    letter-spacing: 0.008em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes saathi-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-saathi-float {
+  animation: saathi-float 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-saathi-float {
+    animation: none;
+  }
+}
+
+/* Prose styling for AI markdown responses */
+.saathi-prose p {
+  margin-bottom: 0.75rem;
+  line-height: 1.65;
+}
+.saathi-prose p:last-child {
+  margin-bottom: 0;
+}
+.saathi-prose ul, .saathi-prose ol {
+  margin: 0.5rem 0 0.75rem 1.25rem;
+}
+.saathi-prose ul {
+  list-style-type: disc;
+}
+.saathi-prose ol {
+  list-style-type: decimal;
+}
+.saathi-prose li {
+  margin-bottom: 0.3rem;
+  line-height: 1.6;
+}
+.saathi-prose strong {
+  font-weight: 600;
+}
+.saathi-prose h1, .saathi-prose h2, .saathi-prose h3 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.45rem;
+}
+.saathi-prose code {
+  font-size: 0.85em;
+  padding: 0.12rem 0.35rem;
+  border-radius: 0.35rem;
+  background-color: rgba(102, 92, 230, 0.08);
+}
+.saathi-prose pre {
+  padding: 0.85rem 1rem;
+  border-radius: 0.75rem;
+  overflow-x: auto;
+  margin: 0.75rem 0;
+  background-color: #161B26;
+  color: #E2E8F0;
+}
+.saathi-prose pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+.saathi-prose blockquote {
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.5rem;
+  background-color: var(--saathi-subtle);
+  color: var(--saathi-text-secondary);
+  margin: 0.75rem 0;
+}

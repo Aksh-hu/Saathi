@@ -1,0 +1,6 @@
+{
+  "name": "Saathi",
+  "description": "Different perspectives. One evolving idea. A collaborative AI-assisted university learning platform connecting private exploration, class discovery, and real-time shared workspaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
